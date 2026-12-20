@@ -1,0 +1,7 @@
+videos/*.mp4
+videos/*.mov
+*.mp3
+__pycache__/
+node_modules/
+venv/
+.env
